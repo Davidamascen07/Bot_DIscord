@@ -1,0 +1,10 @@
+# Ignorar arquivos de configuração sensíveis e dependências
+config.js
+config.py
+.env
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+gravacoes/

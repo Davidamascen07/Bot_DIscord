@@ -1,0 +1,4 @@
+discord.py[voice]
+pynacl
+ffmpeg-python
+asyncio
